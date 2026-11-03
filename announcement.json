@@ -1,7 +1,7 @@
 {
-  "id": "notice-2026-10-05",
-  "title": "Timetable updates",
-  "message": "You will be logged out to update your timetable.",
-  "active": false,
-  "action": "logout"
+  "id": "notice-03-11-2026",
+  "title": "Vertretungsplan unavailable",
+  "message": "The Vertretungsplan website managed by the school is currently unavailable, we cannot do anything about it. (logging out doesn't help)",
+  "active": true,
+  "action": ""
 }
