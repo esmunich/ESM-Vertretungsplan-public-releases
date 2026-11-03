@@ -2,6 +2,6 @@
   "id": "notice-03-11-2026",
   "title": "Vertretungsplan unavailable",
   "message": "The Vertretungsplan website managed by the school is currently unavailable, we cannot do anything about it. (logging out doesn't help)",
-  "active": true,
+  "active": false,
   "action": ""
 }
