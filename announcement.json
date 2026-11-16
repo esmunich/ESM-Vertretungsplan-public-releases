@@ -2,6 +2,6 @@
   "id": "notice-16-11-2026-timetable",
   "title": "Fix timetable",
   "message": "Logout will be initiated",
-  "active": true,
+  "active": false,
   "action": "logout"
 }
